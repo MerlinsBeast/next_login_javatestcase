@@ -28,7 +28,7 @@ public class RegisterPage extends BasePage {
   public static final String LOGIN_LINK =
       "//a[@href='/login' and normalize-space()='Sign in']";
   public static final String ALERT_TEXT =
-      "//div[@role='alert']//div[@data-slot='alert-description-does-not-exist']";
+      "//div[@role='alert']//div[@data-slot='alert-description']";
 
   public RegisterPage(WebDriver driver) {
     super(driver);
